@@ -76,3 +76,8 @@ venv*/
 **/workdir/**
 
 **/.env
+# CeRAS turbofan generated outputs and local baseline snapshots
+/integration_tests/ceras_turbofan/conventional/workdir/
+/integration_tests/ceras_turbofan/reference/
+/integration_tests/ceras_turbofan/**/.ipynb_checkpoints/
+/integration_tests/ceras_turbofan/**/__pycache__/
